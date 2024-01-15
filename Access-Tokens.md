@@ -30,7 +30,7 @@ echo '<a href="' . $authenticationUrl . '">' .
     '<img src="/path/to/tiktok/logo.png" /> Continue With TikTok' .
 '</a>';
 ```
-## Get TikTok User Access Token
+## TikTok User Access Token
 Once the user logs in through TikTok, TikTokdirects them to your redirect uri and appends on a code. For the above example, once the user logs in, TikTok would redirect them to "[https://path/to/tiktok/login/redirect.php?code={code}](https://path/to/tiktok/login/redirect.php?code=%7Bcode%7D)". We then can exchange this code for an access token.
 ```php
 use TikTok\Authentication\Authentication;
