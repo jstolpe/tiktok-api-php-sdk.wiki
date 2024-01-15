@@ -78,7 +78,7 @@ $authentication = new Authentication( array( // instantiate authentication
 // revoke token
 $revokeToken = $authentication->revokeAccessToken( '<ACCESS_TOKEN>' );
 ```
-## Client TikTok Access Token
+## TikTok Client Access Token
 Client access token is a type of access token that does not need user authorization. This is typically used by clients to access resources about themselves or a TikTok application, rather than to access a user's resources. The use cases are to access [Research API](https://developers.tiktok.com/products/research-api/) and [Commercial Content API](https://developers.tiktok.com/products/commercial-content-api/).
 ```php
 use TikTok\Authentication\Authentication;
