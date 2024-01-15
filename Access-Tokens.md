@@ -49,7 +49,7 @@ $tokenFromCode = $authentication->getAccessTokenFromCode( $_GET['code'], $redire
 // access token 
 $userToken = $tokenFromCode['access_token'];
 ```
-## Refresh Access Token
+## Refresh TikTok Access Token
 Although the fetched access_token expires within 24 hours, it can be refreshed without user consent. The developer's back-end server can schedule background jobs to keep tokens up to date.
 ```php
 use TikTok\Authentication\Authentication;
@@ -65,7 +65,7 @@ $tokenRefresh = $authentication->getRefreshAccessToken( '<ACCESS_TOKEN>' );
 // access token 
 $userToken = $tokenRefresh['access_token'];
 ```
-## Revoke Access Token
+## Revoke TikTok Access Token
 When a user wants to disconnect your application from TikTok, you can revoke their tokens so the user will no longer see your application on the Manage app permissions page of the TikTok for Developers website.
 ```php
 use TikTok\Authentication\Authentication;
@@ -78,7 +78,7 @@ $authentication = new Authentication( array( // instantiate authentication
 // revoke token
 $revokeToken = $authentication->revokeAccessToken( '<ACCESS_TOKEN>' );
 ```
-## Client Access Token
+## Client TikTok Access Token
 Client access token is a type of access token that does not need user authorization. This is typically used by clients to access resources about themselves or a TikTok application, rather than to access a user's resources. The use cases are to access [Research API](https://developers.tiktok.com/products/research-api/) and [Commercial Content API](https://developers.tiktok.com/products/commercial-content-api/).
 ```php
 use TikTok\Authentication\Authentication;
