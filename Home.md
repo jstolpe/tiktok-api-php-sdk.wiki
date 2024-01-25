@@ -5,5 +5,5 @@ This wiki contains documentation on how to use the TikTok API PHP SDK.
 ## Endpoints
 * [Access Tokens](https://github.com/jstolpe/tiktok-api-php-sdk/wiki/Access-Tokens)
 * User
-  * [Info](https://github.com/jstolpe/instagram-graph-api-php-sdk/wiki/User-Info)
+  * [Info](https://github.com/jstolpe/instagram-graph-api-php-sdk/wiki/User)
 
