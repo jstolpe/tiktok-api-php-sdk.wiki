@@ -38,7 +38,7 @@ $fields = array( // customize fields for the videos
 );
 
 // get video list (params and fields can both be omitted for default functionality)
-$videoList = $user->getSelf( $params, $fields );
+$videoList = $video->getList( $params, $fields );
 
 if ( $videoList['cursor_next'] ) { // we have more videos
     // add on cursor for the next request
