@@ -15,7 +15,7 @@ $config = array( // instantiation config params
 $video = new Video( $config );
 
 $params = array( // customize params for the request
-    'max_count' => 5 // customize how many videos we want in each request
+    'max_count' => 5 // customize how many videos we want in each request (max is 20)
 );
 
 $fields = array( // customize fields for the videos
