@@ -1,5 +1,7 @@
 To get a list of a users videos we need is an access token with the scope video.list, along with the fields we want to request for each video. If you don't pass in any fields, the sdk will request all possible fields for each video.
 
+[YouTube Tutorial Playlist](https://www.youtube.com/watch?v=a3S4YhAU5Bk&list=PL0glhsZ01I-BWvKCRnZtkG4bBoOB3LivT&index=4)
+
 ## TikTok List Videos
 Returns a paginated list for the given user's public TikTok video posts, sorted by create_time in descending order. Omit the $params array and the api will return the default otherwise you can specify request params. Omit the $fields parameter and the SDK will return all possible video fields as defined in the Video class $fields array. Specify the $fields parameter to customize the fields you want back. If the response "cursor_next" then you need to add on 'cursor' with the value from the response 'cursor_next' to your $params and then call getSelf() again to get the next batch of videos.
 ```php
