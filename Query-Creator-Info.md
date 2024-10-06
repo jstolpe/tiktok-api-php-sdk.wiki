@@ -1,6 +1,6 @@
 This API returns profile and permission information of the current user. When rendering the Export to TikTok page, your app must invoke the API and use the latest creator information returned to display the account's available privacy level options and video/photo interaction settings.
 
-## TikTok Get Post Status
+## TikTok Query Creator Info
 Returns profile and permission information of the current user.
 ```php
 use TikTok\Post\Post;
