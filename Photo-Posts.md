@@ -1,6 +1,6 @@
 This endpoint allows you to post directly or upload photos to TikTok. We need an access token and the scope video.publish or video.upload.
 
-## TikTok Get Post Status
+## TikTok Post Photos
 Allows for up to 35 imgage URLs that are publicly accessible and verified with your app. Returns info on the post "publish_id" for your post along with any errors that might have occurred. 
 ```php
 use TikTok\Post\Post;
