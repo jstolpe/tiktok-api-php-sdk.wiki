@@ -1,4 +1,4 @@
-This endpoint allows you to post directly or upload photos to TikTok. We need an access token and the scope video.publish.
+This endpoint allows you to post directly or upload videos to TikTok. We need an access token and the scope video.publish.
 
 ## TikTok Post Videos
 Returns info on the post "publish_id" for your post along with any errors that might have occurred. Specify all post related fields and values in the $params array.
