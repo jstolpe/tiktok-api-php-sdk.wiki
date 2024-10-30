@@ -1,6 +1,6 @@
 This method allows you to post directly or upload videos to TikTok by sending files to TikTok and the files do not need to be publicly accessible like they do when using the "from url" endpoint. We need an access token and the scope video.publish.
 
-## Step 1: Obtain the upload_url from TikTok API.
+## Step 1: Obtain the upload_url
 The first step is to pass along all the post info with the source set to "FILE_UPLOAD". TikTok will return an "upload_url" which is the full endpoint we need to use in the next step for sending our file to the TikTok servers.
 ```php
 use TikTok\Post\Post;
@@ -30,7 +30,7 @@ $params = array(
 // post video to tiktok
 $publish = $post->publish( $params );
 ```
-## Step 2: Send the file to the "upload_url".
+## Step 2: Send the file to the "upload_url" obtained in step 1
 The second step is where the file actually gets uploaded to TikTok.
 ```php
 use TikTok\Post\Post;
