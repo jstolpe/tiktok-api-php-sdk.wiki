@@ -10,7 +10,7 @@ This wiki contains documentation on how to use the TikTok API PHP SDK.
   * [Query Videos](https://github.com/jstolpe/tiktok-api-php-sdk/wiki/query-videos)
 * Content Posting API
   * Video
-    * [Direct Post]From URL](https://github.com/jstolpe/tiktok-api-php-sdk/wiki/Video-Posts)
+    * [Direct Post](https://github.com/jstolpe/tiktok-api-php-sdk/wiki/Video-Posts)
     * [Upload Draft](https://github.com/jstolpe/tiktok-api-php-sdk/wiki/Upload-Draft)
   * [Photos](https://github.com/jstolpe/tiktok-api-php-sdk/wiki/Photo-Posts)
   * [Query Creator Info](https://github.com/jstolpe/tiktok-api-php-sdk/wiki/Query-Creator-Info)
