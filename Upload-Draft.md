@@ -1,5 +1,7 @@
 Use this endpoint to upload a video without posting it. It will appear in the drafts folder on TikTok. Requires a user access token and the video.upload scope.
 
+[YouTube Tutorial](https://youtu.be/M2b1rRlNDVQ?si=4jAL491B4Lhyf8pp&t=751)
+
 ## TikTok Upload Draft
 Returns info on the post "publish_id" for your post along with any errors that might have occurred.
 ```php
